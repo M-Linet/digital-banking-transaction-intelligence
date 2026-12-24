@@ -307,4 +307,3 @@ python scripts/run_all.py                              # data → DB → SQL →
 Then open `powerbi/TausiDigitalBank.pbip` in Power BI Desktop and click **Refresh**. The generated data (about 280 MB) is git-ignored and is rebuilt deterministically from the seed. The CBK context file in `data/context/` is small, real and committed.
 
 ---
-*Interview preparation: [`reports/interview_questions.md`](reports/interview_questions.md).*
